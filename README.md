@@ -28,7 +28,8 @@ Hi, I'm **Nadin Keyla**! 👋🌼
 # 🤝 Leadership & Organizations
 - 🏛️ Student Representative Council, Komisi 1 Pengawasan (DPM)
 - ❤️ Indonesian Red Cross Student Volunteer (KSR)
-- 🌲 Scout Organization, Giat Pramuka 
+- 🌲 Scout Organization, Giat Pramuka
+  
 ✨ *Leadership is a journey of learning, serving, and growing.*
 # 📫 Contact
 - 💻 GitHub: https://github.com/nadinkeylay
