@@ -35,5 +35,5 @@ Hi, I'm **Nadin Keyla**! 👋🌼
 # 📫 Contact
 - 💻 GitHub: https://github.com/nadinkeylay
 - 💼 LinkedIn: https://www.linkedin.com/in/nadin-keyla-/
-- 📧 Email: *nadinkeula10@gmail.com*
+- 📧 Email: *nadinkeyla10@gmail.com*
 > *"Every experience is a new page in my journey. I'm excited to keep learning, growing, and making a meaningful impact."* 🌼
